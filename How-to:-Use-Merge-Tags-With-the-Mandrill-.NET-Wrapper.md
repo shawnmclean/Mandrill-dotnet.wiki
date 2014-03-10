@@ -1,4 +1,4 @@
-According to the Mandrill help page on merge tags, the syntax for a merge tag is `*|TAG_NAME|*`.
+According to the[ Mandrill help page on merge tags](http://help.mandrill.com/entries/21678522-How-do-I-use-merge-tags-to-add-dynamic-content-), the syntax for a merge tag is `*|TAG_NAME|*`.
 
 You can use the API to specify merge tags for either the global message or per-recipient.
 
