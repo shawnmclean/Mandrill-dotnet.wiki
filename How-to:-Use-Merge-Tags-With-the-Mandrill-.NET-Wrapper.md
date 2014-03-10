@@ -44,6 +44,13 @@ foreach (var user in listOfUsers)
 ```
 This would substitute the merge tag value only for the specific e-mail address that you specify in the first variable.
 
+###Sending the Merge Email
+To send the email, you would send it via:
+
+```C#
+mandrill.SendMessage(email, "your-template-slug-name", null); //null is for template contents, since we did not use any.
+```
+
 ###References
 * [How do I use merge tags to add dynamic content?](http://help.mandrill.com/entries/21678522-How-do-I-use-merge-tags-to-add-dynamic-content-) [[Mandrill help](http://help.mandrill.com/)]
 * [Issue #40: Merge vars for Templates](https://github.com/shawnmclean/Mandrill-dotnet/issues/40)
