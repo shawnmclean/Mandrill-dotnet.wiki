@@ -2,17 +2,18 @@ For an explanation of Mandrill WebHooks, see http://help.mandrill.com/entries/21
 
 The format of the WebHook is described http://help.mandrill.com/entries/24466132-Webhook-Format
 
-Setup the binding model.   According to the documentation, the only parameter is 'mandrill_events', which is reflected in the model below.
+To setup the binding model, create a class something like this:
 
-`
+
+    
     public class MandrillWebHookBindingModel
-    {
+    {  
         public string mandrill_events { get; set; } 
     }
-`
+    
 
 Then in your controller, set up the method to receive the WebHook like so:
-`
+
     using Mandrill;
     using Newtonsoft.Json;
 
@@ -30,4 +31,5 @@ Then in your controller, set up the method to receive the WebHook like so:
             return Ok();
         }
     }
-`
+
+
