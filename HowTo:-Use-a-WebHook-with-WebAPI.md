@@ -3,6 +3,7 @@ For an explanation of Mandrill WebHooks, see http://help.mandrill.com/entries/21
 The format of the WebHook is described http://help.mandrill.com/entries/24466132-Webhook-Format
 
 Setup the binding model.   According to the documentation, the only parameter is 'mandrill_events', which is reflected in the model below.
+
 `
     public class MandrillWebHookBindingModel
     {
