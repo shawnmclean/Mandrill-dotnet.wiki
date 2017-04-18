@@ -2,7 +2,7 @@ According to the[ Mandrill help page on merge tags](http://help.mandrill.com/ent
 
 You can use the API to specify merge tags for either the global message or per-recipient.
 
-####Before You Begin
+#### Before You Begin
 Templates are set up based on an `EmailMessage` object, so you should already have one of those in your code.
 
 ```C#
@@ -17,7 +17,7 @@ var email = new EmailMessage
   };
 ```
 
-###Adding Global Merge Tag Variables
+### Adding Global Merge Tag Variables
 These variables will be substituted the same for all recipients.
 
 For example, if in your Mandrill template, you had:
@@ -29,7 +29,7 @@ email.AddGlobalVariable("SUPPORT_TEAM_EMAIL", "support@mysite.com");
 ```
 All users would then receive this variable.
 
-###Adding Recipient-based Merge Tag Variables
+### Adding Recipient-based Merge Tag Variables
 If you used a `*|USER_NAME|*` merge tag in your e-mail, like so:
 > Dear `*|USER_NAME|*`, 
 
@@ -44,13 +44,13 @@ foreach (var user in listOfUsers)
 ```
 This would substitute the merge tag value only for the specific e-mail address that you specify in the first variable.
 
-###Sending the Merge Email
+### Sending the Merge Email
 To send the email, you would send it via:
 
 ```C#
 mandrill.SendMessage(email, "your-template-slug-name", null); //null is for template contents, since we did not use any.
 ```
 
-###References
+### References
 * [How do I use merge tags to add dynamic content?](http://help.mandrill.com/entries/21678522-How-do-I-use-merge-tags-to-add-dynamic-content-) [[Mandrill help](http://help.mandrill.com/)]
 * [Issue #40: Merge vars for Templates](https://github.com/shawnmclean/Mandrill-dotnet/issues/40)
